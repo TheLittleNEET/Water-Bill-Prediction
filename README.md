@@ -144,6 +144,9 @@ Jalankan semua sel. Notebook akan menghasilkan `data_tagihan_air_natural.csv` da
 
 Untuk mencoba kasus lain, ubah array `rumah_A` atau `rumah_B` di `pattern.ino`.
 
+## Demo
+https://youtu.be/AxyXa5LsmZ4
+
 ## Catatan
 
 - Data bersifat simulasi, sehingga koefisien model mencerminkan aturan yang dipakai saat membuat dataset, bukan pola pemakaian air nyata.

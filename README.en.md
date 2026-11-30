@@ -149,3 +149,6 @@ To try other cases, edit the `rumah_A` or `rumah_B` arrays in `pattern.ino`.
 - The data is simulated, so the model coefficients reflect the rules used to generate the dataset, not real water usage patterns.
 - The Rp 4,500/m³ rate and Rp 20,000 fixed fee are examples only, not official PDAM tariffs.
 - A linear model does not bound its predictions, so values outside the training data range should be treated with care.
+
+## Demo
+https://youtu.be/AxyXa5LsmZ4
